@@ -532,12 +532,12 @@
 
   <!-- Historical Contribution Stack Blocks -->
   <g id="tetris-stack">
-    <use href="#tetris-block" x="345" y="333" fill="#FACC15" opacity="0.85" />
-<use href="#tetris-block" x="345" y="312" fill="#FACC15" opacity="0.85" />
-<use href="#tetris-block" x="345" y="291" fill="#A855F7" opacity="0.85" />
-<use href="#tetris-block" x="345" y="270" fill="#A855F7" opacity="0.85" />
-<use href="#tetris-block" x="345" y="249" fill="#22C55E" opacity="0.85" />
-<use href="#tetris-block" x="345" y="228" fill="#22C55E" opacity="0.85" />
+    <use href="#tetris-block" x="324" y="333" fill="#00F0FF" opacity="0.85" />
+<use href="#tetris-block" x="324" y="312" fill="#00F0FF" opacity="0.85" />
+<use href="#tetris-block" x="324" y="291" fill="#FACC15" opacity="0.85" />
+<use href="#tetris-block" x="324" y="270" fill="#FACC15" opacity="0.85" />
+<use href="#tetris-block" x="324" y="249" fill="#A855F7" opacity="0.85" />
+<use href="#tetris-block" x="324" y="228" fill="#A855F7" opacity="0.85" />
 
   </g>
 
